@@ -24,7 +24,7 @@
     {
       "fixtureId": 560652,
       "kickoffUtc": "2026-11-28T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 341,
         "name": "Leeds United FC",
@@ -36,14 +36,14 @@
         "crest": "https://crests.football-data.org/1076.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 3,
+        "a": 0
       }
     },
     {
       "fixtureId": 560655,
       "kickoffUtc": "2026-11-28T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 66,
         "name": "Manchester United FC",
@@ -55,14 +55,14 @@
         "crest": "https://crests.football-data.org/402.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 0,
+        "a": 4
       }
     },
     {
       "fixtureId": 560653,
       "kickoffUtc": "2026-11-28T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 349,
         "name": "Ipswich Town FC",
@@ -74,8 +74,8 @@
         "crest": "https://crests.football-data.org/58.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 2,
+        "a": 2
       }
     },
     {
