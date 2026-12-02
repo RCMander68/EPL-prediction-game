@@ -98,23 +98,23 @@
         },
         {
           "rank": 14,
+          "id": 1076,
+          "name": "Coventry City FC",
+          "played": 13,
+          "points": 15
+        },
+        {
+          "rank": 15,
           "id": 351,
           "name": "Nottingham Forest FC",
           "played": 12,
           "points": 12
         },
         {
-          "rank": 15,
+          "rank": 16,
           "id": 349,
           "name": "Ipswich Town FC",
-          "played": 12,
-          "points": 12
-        },
-        {
-          "rank": 16,
-          "id": 1076,
-          "name": "Coventry City FC",
-          "played": 12,
+          "played": 13,
           "points": 12
         },
         {
