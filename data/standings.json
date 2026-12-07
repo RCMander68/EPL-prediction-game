@@ -9,8 +9,8 @@
           "rank": 1,
           "id": 57,
           "name": "Arsenal FC",
-          "played": 13,
-          "points": 30
+          "played": 14,
+          "points": 31
         },
         {
           "rank": 2,
@@ -72,20 +72,20 @@
           "rank": 10,
           "id": 73,
           "name": "Tottenham Hotspur FC",
-          "played": 13,
-          "points": 19
+          "played": 14,
+          "points": 20
         },
         {
           "rank": 11,
-          "id": 67,
-          "name": "Newcastle United FC",
-          "played": 13,
+          "id": 58,
+          "name": "Aston Villa FC",
+          "played": 14,
           "points": 19
         },
         {
           "rank": 12,
-          "id": 58,
-          "name": "Aston Villa FC",
+          "id": 67,
+          "name": "Newcastle United FC",
           "played": 14,
           "points": 19
         },
@@ -93,8 +93,8 @@
           "rank": 13,
           "id": 62,
           "name": "Everton FC",
-          "played": 13,
-          "points": 17
+          "played": 14,
+          "points": 18
         },
         {
           "rank": 14,
@@ -114,8 +114,8 @@
           "rank": 16,
           "id": 63,
           "name": "Fulham FC",
-          "played": 13,
-          "points": 12
+          "played": 14,
+          "points": 13
         },
         {
           "rank": 17,
@@ -126,17 +126,17 @@
         },
         {
           "rank": 18,
+          "id": 71,
+          "name": "Sunderland AFC",
+          "played": 14,
+          "points": 12
+        },
+        {
+          "rank": 19,
           "id": 66,
           "name": "Manchester United FC",
           "played": 14,
           "points": 11
-        },
-        {
-          "rank": 19,
-          "id": 71,
-          "name": "Sunderland AFC",
-          "played": 13,
-          "points": 9
         },
         {
           "rank": 20,
@@ -250,31 +250,31 @@
         },
         {
           "rank": 15,
+          "id": 1081,
+          "name": "Preston North End FC",
+          "played": 8,
+          "points": 10
+        },
+        {
+          "rank": 16,
           "id": 60,
           "name": "Bolton Wanderers FC",
           "played": 8,
           "points": 10
         },
         {
-          "rank": 16,
+          "rank": 17,
           "id": 715,
           "name": "Cardiff City FC",
           "played": 8,
           "points": 10
         },
         {
-          "rank": 17,
-          "id": 1081,
-          "name": "Preston North End FC",
-          "played": 7,
-          "points": 9
-        },
-        {
           "rank": 18,
           "id": 328,
           "name": "Burnley FC",
-          "played": 8,
-          "points": 7
+          "played": 9,
+          "points": 8
         },
         {
           "rank": 19,
