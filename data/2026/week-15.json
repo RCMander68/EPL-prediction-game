@@ -81,7 +81,7 @@
     {
       "fixtureId": 560682,
       "kickoffUtc": "2026-12-13T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 71,
         "name": "Sunderland AFC",
@@ -93,14 +93,14 @@
         "crest": "https://crests.football-data.org/351.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 2,
+        "a": 2
       }
     },
     {
       "fixtureId": 560685,
       "kickoffUtc": "2026-12-13T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 397,
         "name": "Brighton & Hove Albion FC",
@@ -112,14 +112,14 @@
         "crest": "https://crests.football-data.org/62.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 2,
+        "a": 1
       }
     },
     {
       "fixtureId": 560688,
       "kickoffUtc": "2026-12-13T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 57,
         "name": "Arsenal FC",
@@ -131,14 +131,14 @@
         "crest": "https://crests.football-data.org/bournemouth.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 4,
+        "a": 1
       }
     },
     {
       "fixtureId": 560687,
       "kickoffUtc": "2026-12-13T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 1076,
         "name": "Coventry City FC",
@@ -150,14 +150,14 @@
         "crest": "https://crests.football-data.org/58.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 0,
+        "a": 6
       }
     },
     {
       "fixtureId": 560683,
       "kickoffUtc": "2026-12-13T19:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 354,
         "name": "Crystal Palace FC",
@@ -169,8 +169,8 @@
         "crest": "https://crests.football-data.org/66.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 2,
+        "a": 1
       }
     },
     {
