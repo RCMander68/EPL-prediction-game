@@ -176,7 +176,7 @@
     {
       "fixtureId": 560684,
       "kickoffUtc": "2026-12-14T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 322,
         "name": "Hull City AFC",
@@ -188,8 +188,8 @@
         "crest": "https://crests.football-data.org/73.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 2,
+        "a": 0
       }
     }
   ]
