@@ -9,8 +9,8 @@
           "rank": 1,
           "id": 57,
           "name": "Arsenal FC",
-          "played": 15,
-          "points": 34
+          "played": 16,
+          "points": 37
         },
         {
           "rank": 2,
@@ -21,17 +21,17 @@
         },
         {
           "rank": 3,
+          "id": 397,
+          "name": "Brighton & Hove Albion FC",
+          "played": 16,
+          "points": 30
+        },
+        {
+          "rank": 4,
           "id": 64,
           "name": "Liverpool FC",
           "played": 16,
           "points": 29
-        },
-        {
-          "rank": 4,
-          "id": 397,
-          "name": "Brighton & Hove Albion FC",
-          "played": 15,
-          "points": 27
         },
         {
           "rank": 5,
@@ -91,58 +91,58 @@
         },
         {
           "rank": 13,
-          "id": 62,
-          "name": "Everton FC",
-          "played": 15,
+          "id": 351,
+          "name": "Nottingham Forest FC",
+          "played": 16,
           "points": 18
         },
         {
           "rank": 14,
+          "id": 62,
+          "name": "Everton FC",
+          "played": 16,
+          "points": 18
+        },
+        {
+          "rank": 15,
           "id": 1076,
           "name": "Coventry City FC",
           "played": 16,
           "points": 16
         },
         {
-          "rank": 15,
-          "id": 351,
-          "name": "Nottingham Forest FC",
-          "played": 15,
-          "points": 15
+          "rank": 16,
+          "id": 71,
+          "name": "Sunderland AFC",
+          "played": 16,
+          "points": 14
         },
         {
-          "rank": 16,
+          "rank": 17,
           "id": 63,
           "name": "Fulham FC",
           "played": 16,
           "points": 13
         },
         {
-          "rank": 17,
-          "id": 71,
-          "name": "Sunderland AFC",
-          "played": 15,
-          "points": 13
-        },
-        {
           "rank": 18,
-          "id": 349,
-          "name": "Ipswich Town FC",
-          "played": 15,
+          "id": 354,
+          "name": "Crystal Palace FC",
+          "played": 16,
           "points": 12
         },
         {
           "rank": 19,
-          "id": 66,
-          "name": "Manchester United FC",
-          "played": 15,
-          "points": 11
+          "id": 349,
+          "name": "Ipswich Town FC",
+          "played": 16,
+          "points": 12
         },
         {
           "rank": 20,
-          "id": 354,
-          "name": "Crystal Palace FC",
-          "played": 15,
+          "id": 66,
+          "name": "Manchester United FC",
+          "played": 16,
           "points": 11
         }
       ]
