@@ -176,7 +176,7 @@
     {
       "fixtureId": 560701,
       "kickoffUtc": "2026-12-21T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 61,
         "name": "Chelsea FC",
@@ -188,8 +188,8 @@
         "crest": "https://crests.football-data.org/58.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 0,
+        "a": 2
       }
     }
   ]
