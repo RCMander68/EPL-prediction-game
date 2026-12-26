@@ -3,46 +3,8 @@
   "gameweek": 25,
   "fixtures": [
     {
-      "fixtureId": 560782,
-      "kickoffUtc": "2027-02-10T20:00:00Z",
-      "status": "TIMED",
-      "home": {
-        "id": 62,
-        "name": "Everton FC",
-        "crest": "https://crests.football-data.org/62.png"
-      },
-      "away": {
-        "id": 341,
-        "name": "Leeds United FC",
-        "crest": "https://crests.football-data.org/341.png"
-      },
-      "score": {
-        "h": null,
-        "a": null
-      }
-    },
-    {
-      "fixtureId": 560783,
-      "kickoffUtc": "2027-02-10T20:00:00Z",
-      "status": "TIMED",
-      "home": {
-        "id": 1076,
-        "name": "Coventry City FC",
-        "crest": "https://crests.football-data.org/1076.png"
-      },
-      "away": {
-        "id": 64,
-        "name": "Liverpool FC",
-        "crest": "https://crests.football-data.org/64.png"
-      },
-      "score": {
-        "h": null,
-        "a": null
-      }
-    },
-    {
       "fixtureId": 560784,
-      "kickoffUtc": "2027-02-10T20:00:00Z",
+      "kickoffUtc": "2027-02-09T19:30:00Z",
       "status": "TIMED",
       "home": {
         "id": 322,
@@ -61,7 +23,7 @@
     },
     {
       "fixtureId": 560785,
-      "kickoffUtc": "2027-02-10T20:00:00Z",
+      "kickoffUtc": "2027-02-09T19:30:00Z",
       "status": "TIMED",
       "home": {
         "id": 58,
@@ -80,7 +42,7 @@
     },
     {
       "fixtureId": 560786,
-      "kickoffUtc": "2027-02-10T20:00:00Z",
+      "kickoffUtc": "2027-02-09T19:30:00Z",
       "status": "TIMED",
       "home": {
         "id": 354,
@@ -98,8 +60,65 @@
       }
     },
     {
+      "fixtureId": 560790,
+      "kickoffUtc": "2027-02-09T20:15:00Z",
+      "status": "TIMED",
+      "home": {
+        "id": 66,
+        "name": "Manchester United FC",
+        "crest": "https://crests.football-data.org/66.png"
+      },
+      "away": {
+        "id": 397,
+        "name": "Brighton & Hove Albion FC",
+        "crest": "https://crests.football-data.org/397.png"
+      },
+      "score": {
+        "h": null,
+        "a": null
+      }
+    },
+    {
+      "fixtureId": 560782,
+      "kickoffUtc": "2027-02-10T19:30:00Z",
+      "status": "TIMED",
+      "home": {
+        "id": 62,
+        "name": "Everton FC",
+        "crest": "https://crests.football-data.org/62.png"
+      },
+      "away": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "crest": "https://crests.football-data.org/341.png"
+      },
+      "score": {
+        "h": null,
+        "a": null
+      }
+    },
+    {
+      "fixtureId": 560783,
+      "kickoffUtc": "2027-02-10T19:30:00Z",
+      "status": "TIMED",
+      "home": {
+        "id": 1076,
+        "name": "Coventry City FC",
+        "crest": "https://crests.football-data.org/1076.png"
+      },
+      "away": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "score": {
+        "h": null,
+        "a": null
+      }
+    },
+    {
       "fixtureId": 560787,
-      "kickoffUtc": "2027-02-10T20:00:00Z",
+      "kickoffUtc": "2027-02-10T19:30:00Z",
       "status": "TIMED",
       "home": {
         "id": 67,
@@ -118,7 +137,7 @@
     },
     {
       "fixtureId": 560788,
-      "kickoffUtc": "2027-02-10T20:00:00Z",
+      "kickoffUtc": "2027-02-10T19:30:00Z",
       "status": "TIMED",
       "home": {
         "id": 63,
@@ -137,7 +156,7 @@
     },
     {
       "fixtureId": 560789,
-      "kickoffUtc": "2027-02-10T20:00:00Z",
+      "kickoffUtc": "2027-02-10T20:15:00Z",
       "status": "TIMED",
       "home": {
         "id": 73,
@@ -155,27 +174,8 @@
       }
     },
     {
-      "fixtureId": 560790,
-      "kickoffUtc": "2027-02-10T20:00:00Z",
-      "status": "TIMED",
-      "home": {
-        "id": 66,
-        "name": "Manchester United FC",
-        "crest": "https://crests.football-data.org/66.png"
-      },
-      "away": {
-        "id": 397,
-        "name": "Brighton & Hove Albion FC",
-        "crest": "https://crests.football-data.org/397.png"
-      },
-      "score": {
-        "h": null,
-        "a": null
-      }
-    },
-    {
       "fixtureId": 560791,
-      "kickoffUtc": "2027-02-10T20:00:00Z",
+      "kickoffUtc": "2027-02-11T20:00:00Z",
       "status": "TIMED",
       "home": {
         "id": 349,

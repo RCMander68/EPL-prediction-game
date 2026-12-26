@@ -3,6 +3,44 @@
   "gameweek": 27,
   "fixtures": [
     {
+      "fixtureId": 560807,
+      "kickoffUtc": "2027-02-26T20:00:00Z",
+      "status": "TIMED",
+      "home": {
+        "id": 63,
+        "name": "Fulham FC",
+        "crest": "https://crests.football-data.org/63.png"
+      },
+      "away": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "crest": "https://crests.football-data.org/341.png"
+      },
+      "score": {
+        "h": null,
+        "a": null
+      }
+    },
+    {
+      "fixtureId": 560811,
+      "kickoffUtc": "2027-02-27T12:30:00Z",
+      "status": "TIMED",
+      "home": {
+        "id": 322,
+        "name": "Hull City AFC",
+        "crest": "https://crests.football-data.org/322.png"
+      },
+      "away": {
+        "id": 65,
+        "name": "Manchester City FC",
+        "crest": "https://crests.football-data.org/65.png"
+      },
+      "score": {
+        "h": null,
+        "a": null
+      }
+    },
+    {
       "fixtureId": 560802,
       "kickoffUtc": "2027-02-27T15:00:00Z",
       "status": "TIMED",
@@ -15,25 +53,6 @@
         "id": 71,
         "name": "Sunderland AFC",
         "crest": "https://crests.football-data.org/71.png"
-      },
-      "score": {
-        "h": null,
-        "a": null
-      }
-    },
-    {
-      "fixtureId": 560803,
-      "kickoffUtc": "2027-02-27T15:00:00Z",
-      "status": "TIMED",
-      "home": {
-        "id": 66,
-        "name": "Manchester United FC",
-        "crest": "https://crests.football-data.org/66.png"
-      },
-      "away": {
-        "id": 57,
-        "name": "Arsenal FC",
-        "crest": "https://crests.football-data.org/57.png"
       },
       "score": {
         "h": null,
@@ -98,63 +117,6 @@
       }
     },
     {
-      "fixtureId": 560807,
-      "kickoffUtc": "2027-02-27T15:00:00Z",
-      "status": "TIMED",
-      "home": {
-        "id": 63,
-        "name": "Fulham FC",
-        "crest": "https://crests.football-data.org/63.png"
-      },
-      "away": {
-        "id": 341,
-        "name": "Leeds United FC",
-        "crest": "https://crests.football-data.org/341.png"
-      },
-      "score": {
-        "h": null,
-        "a": null
-      }
-    },
-    {
-      "fixtureId": 560808,
-      "kickoffUtc": "2027-02-27T15:00:00Z",
-      "status": "TIMED",
-      "home": {
-        "id": 58,
-        "name": "Aston Villa FC",
-        "crest": "https://crests.football-data.org/58.png"
-      },
-      "away": {
-        "id": 61,
-        "name": "Chelsea FC",
-        "crest": "https://crests.football-data.org/61.png"
-      },
-      "score": {
-        "h": null,
-        "a": null
-      }
-    },
-    {
-      "fixtureId": 560809,
-      "kickoffUtc": "2027-02-27T15:00:00Z",
-      "status": "TIMED",
-      "home": {
-        "id": 73,
-        "name": "Tottenham Hotspur FC",
-        "crest": "https://crests.football-data.org/73.png"
-      },
-      "away": {
-        "id": 64,
-        "name": "Liverpool FC",
-        "crest": "https://crests.football-data.org/64.png"
-      },
-      "score": {
-        "h": null,
-        "a": null
-      }
-    },
-    {
       "fixtureId": 560810,
       "kickoffUtc": "2027-02-27T15:00:00Z",
       "status": "TIMED",
@@ -174,18 +136,56 @@
       }
     },
     {
-      "fixtureId": 560811,
-      "kickoffUtc": "2027-02-27T15:00:00Z",
+      "fixtureId": 560809,
+      "kickoffUtc": "2027-02-27T17:30:00Z",
       "status": "TIMED",
       "home": {
-        "id": 322,
-        "name": "Hull City AFC",
-        "crest": "https://crests.football-data.org/322.png"
+        "id": 73,
+        "name": "Tottenham Hotspur FC",
+        "crest": "https://crests.football-data.org/73.png"
       },
       "away": {
-        "id": 65,
-        "name": "Manchester City FC",
-        "crest": "https://crests.football-data.org/65.png"
+        "id": 64,
+        "name": "Liverpool FC",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "score": {
+        "h": null,
+        "a": null
+      }
+    },
+    {
+      "fixtureId": 560808,
+      "kickoffUtc": "2027-02-28T14:00:00Z",
+      "status": "TIMED",
+      "home": {
+        "id": 58,
+        "name": "Aston Villa FC",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "away": {
+        "id": 61,
+        "name": "Chelsea FC",
+        "crest": "https://crests.football-data.org/61.png"
+      },
+      "score": {
+        "h": null,
+        "a": null
+      }
+    },
+    {
+      "fixtureId": 560803,
+      "kickoffUtc": "2027-02-28T16:30:00Z",
+      "status": "TIMED",
+      "home": {
+        "id": 66,
+        "name": "Manchester United FC",
+        "crest": "https://crests.football-data.org/66.png"
+      },
+      "away": {
+        "id": 57,
+        "name": "Arsenal FC",
+        "crest": "https://crests.football-data.org/57.png"
       },
       "score": {
         "h": null,
