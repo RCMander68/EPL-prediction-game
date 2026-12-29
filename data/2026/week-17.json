@@ -138,7 +138,7 @@
     {
       "fixtureId": 560706,
       "kickoffUtc": "2026-12-27T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 1076,
         "name": "Coventry City FC",
@@ -150,14 +150,14 @@
         "crest": "https://crests.football-data.org/61.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 1,
+        "a": 3
       }
     },
     {
       "fixtureId": 560703,
       "kickoffUtc": "2026-12-27T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 66,
         "name": "Manchester United FC",
@@ -169,14 +169,14 @@
         "crest": "https://crests.football-data.org/351.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 2,
+        "a": 0
       }
     },
     {
       "fixtureId": 560704,
       "kickoffUtc": "2026-12-27T19:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 354,
         "name": "Crystal Palace FC",
@@ -188,8 +188,8 @@
         "crest": "https://crests.football-data.org/57.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 1,
+        "a": 1
       }
     }
   ]
