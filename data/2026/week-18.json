@@ -5,7 +5,7 @@
     {
       "fixtureId": 560716,
       "kickoffUtc": "2026-12-29T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 322,
         "name": "Hull City AFC",
@@ -17,14 +17,14 @@
         "crest": "https://crests.football-data.org/341.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 0,
+        "a": 5
       }
     },
     {
       "fixtureId": 560719,
       "kickoffUtc": "2026-12-29T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 73,
         "name": "Tottenham Hotspur FC",
@@ -36,14 +36,14 @@
         "crest": "https://crests.football-data.org/397.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 1,
+        "a": 1
       }
     },
     {
       "fixtureId": 560720,
       "kickoffUtc": "2026-12-29T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 62,
         "name": "Everton FC",
@@ -55,14 +55,14 @@
         "crest": "https://crests.football-data.org/65.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 0,
+        "a": 0
       }
     },
     {
       "fixtureId": 560712,
       "kickoffUtc": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 63,
         "name": "Fulham FC",
@@ -74,14 +74,14 @@
         "crest": "https://crests.football-data.org/57.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 1,
+        "a": 2
       }
     },
     {
       "fixtureId": 560713,
       "kickoffUtc": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 1076,
         "name": "Coventry City FC",
@@ -93,14 +93,14 @@
         "crest": "https://crests.football-data.org/402.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 1,
+        "a": 3
       }
     },
     {
       "fixtureId": 560715,
       "kickoffUtc": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 67,
         "name": "Newcastle United FC",
@@ -112,14 +112,14 @@
         "crest": "https://crests.football-data.org/351.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 2,
+        "a": 2
       }
     },
     {
       "fixtureId": 560717,
       "kickoffUtc": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 66,
         "name": "Manchester United FC",
@@ -131,14 +131,14 @@
         "crest": "https://crests.football-data.org/71.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 2,
+        "a": 0
       }
     },
     {
       "fixtureId": 560721,
       "kickoffUtc": "2026-12-30T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 354,
         "name": "Crystal Palace FC",
@@ -150,14 +150,14 @@
         "crest": "https://crests.football-data.org/bournemouth.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 0,
+        "a": 2
       }
     },
     {
       "fixtureId": 560714,
       "kickoffUtc": "2026-12-30T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 58,
         "name": "Aston Villa FC",
@@ -169,14 +169,14 @@
         "crest": "https://crests.football-data.org/64.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 2,
+        "a": 5
       }
     },
     {
       "fixtureId": 560718,
       "kickoffUtc": "2026-12-30T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 349,
         "name": "Ipswich Town FC",
@@ -188,8 +188,8 @@
         "crest": "https://crests.football-data.org/61.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 0,
+        "a": 4
       }
     }
   ]

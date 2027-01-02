@@ -5,7 +5,7 @@
     {
       "fixtureId": 560724,
       "kickoffUtc": "2027-01-01T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": {
         "id": 341,
         "name": "Leeds United FC",
@@ -17,8 +17,8 @@
         "crest": "https://crests.football-data.org/62.png"
       },
       "score": {
-        "h": null,
-        "a": null
+        "h": 3,
+        "a": 1
       }
     },
     {
